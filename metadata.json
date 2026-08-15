@@ -1,0 +1,6 @@
+{
+  "name": "PlaceMux - Data Storytelling Executive Portal",
+  "description": "PlaceMux Phase 1 Task 6 Executive Data Storytelling Portal: Marketplace conversion analysis, root-cause diagnostics, and actionable ROI recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
